@@ -35,11 +35,11 @@ class AppState(ctx: Context) {
     var loading by mutableStateOf(false); private set
     var rev by mutableIntStateOf(0); private set          // bumped whenever people or photos change
 
-    fun setAccent(i: Int) { accent = i; prefs.edit().putInt("accent", i).apply() }
-    fun setDark(v: Boolean) { dark = v; prefs.edit().putBoolean("dark", v).apply() }
-    fun setThreshold(v: Float) { threshold = v }
+    @JvmName("updateAccent") fun setAccent(i: Int) { accent = i; prefs.edit().putInt("accent", i).apply() }
+    @JvmName("updateDark") fun setDark(v: Boolean) { dark = v; prefs.edit().putBoolean("dark", v).apply() }
+    @JvmName("updateThreshold") fun setThreshold(v: Float) { threshold = v }
     fun saveThreshold() { prefs.edit().putFloat("threshold", threshold).apply() }
-    fun setFront(v: Boolean) { front = v; prefs.edit().putBoolean("front", v).apply() }
+    @JvmName("updateFront") fun setFront(v: Boolean) { front = v; prefs.edit().putBoolean("front", v).apply() }
 
     /** Re-reads known_faces/ and re-embeds anything new. */
     suspend fun reload() {
