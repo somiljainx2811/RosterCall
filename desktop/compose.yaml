@@ -1,0 +1,12 @@
+services:
+  rostercall:
+    build: .
+    environment:
+      - DISPLAY=${DISPLAY}
+    devices:
+      - /dev/video0:/dev/video0
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+      - ./data:/data
+    security_opt:
+      - label=disable   # lets SELinux on Fedora reach the X11 socket and ./data

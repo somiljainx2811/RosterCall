@@ -1,0 +1,28 @@
+# Personal and biometric data: never commit
+known_faces/
+attendance.csv
+encodings.json
+exports/
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Android / Gradle
+build/
+.gradle/
+.cxx/
+local.properties
+*.apk
+*.jks
+*.keystore
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

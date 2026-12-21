@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+  <!-- scan frame corners -->
+  <path android:strokeColor="#7FCB9B" android:strokeWidth="4" android:strokeLineCap="round" android:fillColor="#00000000"
+      android:pathData="M30,42 L30,32 Q30,30 32,30 L42,30 M66,30 L76,30 Q78,30 78,32 L78,42 M78,66 L78,76 Q78,78 76,78 L66,78 M42,78 L32,78 Q30,78 30,76 L30,66"/>
+  <!-- face -->
+  <path android:fillColor="#D6EBB1" android:pathData="M46,46 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0"/>
+  <path android:fillColor="#D6EBB1" android:pathData="M55,46 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0"/>
+  <path android:strokeColor="#D6EBB1" android:strokeWidth="3.5" android:strokeLineCap="round" android:fillColor="#00000000"
+      android:pathData="M45,60 Q54,69 63,60"/>
+</vector>
